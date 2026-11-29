@@ -1,6 +1,6 @@
 // A basic News tile for each big event in the Meta report, from meta/report.json into meta/tournament-news.json. Run by .github/workflows/sync.yml, after report.mjs.
 // It asks nobody but our own card data: usage is node meta/tournament-news.mjs <cards.json> [out.json].
-// report.json starts empty at a new set, so past tiles stay in the saved file. A hand-written story with the same standings link replaces its tile on the site.
+// Only tiles from the report's own window (since the set or its latest live ban list) are kept. A hand-written story with the same standings link replaces its tile on the site.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
@@ -49,11 +49,13 @@ const saved = existsSync(SAVED) ? JSON.parse(readFileSync(SAVED, 'utf8')) : [];
 let current = saved;
 try {
   const { cards } = JSON.parse(readFileSync(CARDS, 'utf8'));
-  const { events } = JSON.parse(readFileSync(resolve(here, 'report.json'), 'utf8'));
+  const { events, set } = JSON.parse(readFileSync(resolve(here, 'report.json'), 'utf8'));
+  // Tiles from before the report's start (a new set or a live ban list) come off the site (user's call, 2026-11-29).
+  const start = set.cut ?? set.from;
   const legends = legendsIn(cards);
   const tiles = events.filter((e) => e.top?.length).map((e) => tileOf(e, legends));
   const made = new Set(tiles.map((t) => t.slug));
-  current = [...tiles, ...saved.filter((t) => !made.has(t.slug))];
+  current = [...tiles, ...saved.filter((t) => !made.has(t.slug) && t.date >= start)];
   writeFileSync(SAVED, `${JSON.stringify(current)}\n`);
   console.log(`Tournament news: ${current.length} tiles.`);
 } catch (e) {

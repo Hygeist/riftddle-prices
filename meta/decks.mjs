@@ -1,5 +1,5 @@
 // Tournament deck lists for the site's Decks tab, from TopDeck.gg's API into meta/decks.json. Run by .github/workflows/sync.yml.
-// The rules: current set only (meta/sets.json), Constructed events of 250+ players, top 10, each Legend's best list per event, no identical lists.
+// The rules: current set only, and only since its latest live ban list (meta/sets.json), Constructed events of 250+ players, top 10, each Legend's best list per event, no identical lists.
 // It asks once a day. Every other run only republishes the saved file, because sync.mjs rebuilds site/ each time.
 // TopDeck's terms: show a visible credit and link beside the data, and don't sell it. Each list's note and source link carry the credit.
 
@@ -25,7 +25,9 @@ function currentSet(today) {
   const sets = JSON.parse(readFileSync(resolve(here, 'sets.json'), 'utf8')).sort((a, b) => a.from.localeCompare(b.from));
   const set = sets.findLast((s) => s.from <= today);
   if (!set) throw new Error('meta/sets.json has no released set');
-  return set;
+  // Lists from before a live ban list are left out (user's call, 2026-11-29).
+  const cut = (set.bans ?? []).filter((d) => d <= today).at(-1);
+  return { name: set.name, from: cut ?? set.from };
 }
 
 const cardsIn = (zone) => Object.entries(zone ?? {}).map(([name, c]) => [name, c.count]);
@@ -66,14 +68,15 @@ async function fetchDecks(set) {
     });
   }
   console.log(`TopDeck: ${events.length} events (${events.map((e) => e.tournamentName).join('; ')}), ${rows.length} top ${TOP} places, ${decks.length} unique lists.`);
-  return { updated: new Date().toISOString(), set: set.name, decks };
+  return { updated: new Date().toISOString(), set: set.name, from: set.from, decks };
 }
 
 const saved = existsSync(SAVED) ? JSON.parse(readFileSync(SAVED, 'utf8')) : undefined;
 let current = saved;
-if (KEY && (!saved || Date.now() - Date.parse(saved.updated) >= CHECK_EVERY)) {
+const set = currentSet(new Date().toISOString().slice(0, 10));
+if (KEY && (!saved || saved.from !== set.from || Date.now() - Date.parse(saved.updated) >= CHECK_EVERY)) {
   try {
-    current = await fetchDecks(currentSet(new Date().toISOString().slice(0, 10)));
+    current = await fetchDecks(set);
     writeFileSync(SAVED, `${JSON.stringify(current)}\n`);
   } catch (e) {
     // The last good file stays up.

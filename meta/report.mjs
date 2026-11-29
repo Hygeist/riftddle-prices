@@ -24,7 +24,9 @@ function setsOn(today) {
   const sets = JSON.parse(readFileSync(resolve(here, 'sets.json'), 'utf8')).sort((a, b) => a.from.localeCompare(b.from));
   const at = sets.findLastIndex((s) => s.from <= today);
   if (at < 0) throw new Error('meta/sets.json has no released set');
-  return { set: sets[at], next: sets[at + 1] };
+  // A ban list that has gone live starts the meta again, like a new set (user's call, 2026-11-29). `cut` is that date.
+  const cut = (sets[at].bans ?? []).filter((d) => d <= today).at(-1);
+  return { set: { name: sets[at].name, from: sets[at].from, ...(cut ? { cut } : {}) }, next: sets[at + 1] && { name: sets[at + 1].name, from: sets[at + 1].from } };
 }
 
 function legendsByEvent(html) {
@@ -69,9 +71,10 @@ async function refresh(saved) {
   const { set, next } = setsOn(today);
   if (saved && saved.set.name !== set.name) console.log(`New set: ${saved.set.name} to ${set.name}. Starting the meta again.`);
 
-  const known = new Map((saved?.events ?? []).filter((e) => e.date >= set.from).map((e) => [e.id, e]));
+  const start = set.cut ?? set.from;
+  const known = new Map((saved?.events ?? []).filter((e) => e.date >= start).map((e) => [e.id, e]));
   const legends = legendsByEvent(metaPage);
-  const found = eventsIn(listPage, metaPage, set.from);
+  const found = eventsIn(listPage, metaPage, start);
   for (const e of found) known.set(e.id, { ...known.get(e.id), ...e });
   const events = [...known.values()].sort((a, b) => b.date.localeCompare(a.date) || b.players - a.players);
   // A brand new set can have no events yet, but a page with no events at all means zero.gg changed.
@@ -98,7 +101,8 @@ async function refresh(saved) {
 const saved = existsSync(REPORT) ? JSON.parse(readFileSync(REPORT, 'utf8')) : undefined;
 let current = saved;
 let failure;
-if (FORCE || !saved || Date.now() - Date.parse(saved.updated) >= CHECK_EVERY) {
+const newCut = saved && saved.set.cut !== setsOn(new Date().toISOString().slice(0, 10)).set.cut;
+if (FORCE || !saved || newCut || Date.now() - Date.parse(saved.updated) >= CHECK_EVERY) {
   try {
     current = await refresh(saved);
     writeFileSync(REPORT, `${JSON.stringify(current)}\n`);
