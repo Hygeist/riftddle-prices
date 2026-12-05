@@ -43,7 +43,7 @@ jobs:
       - name: Update the Meta report
         continue-on-error: true
         run: node meta/report.mjs
-      # Adds the top 8 of each newly finished main event to the player history (every set, never reset). A problem here keeps the last history.
+      # Adds the top 8 of each newly finished main event to the player history (every set, never reset), and the top 64 to finishes.json for Recall. A problem here keeps the last history.
       - name: Update player history
         continue-on-error: true
         run: node meta/players.mjs
