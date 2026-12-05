@@ -1,0 +1,39 @@
+name: Read store events
+
+# Asia-Pacific store events from playriftbound.com, read once a day at a person's pace (meta/asia.mjs). Asian evening events are over by 02:00 UTC.
+# Only commits meta/asia.json: sync.yml turns it into the site file and does the one Pages deploy.
+on:
+  schedule:
+    - cron: '40 2 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: events
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm i --no-save --no-package-lock puppeteer-core@26
+      - name: Read store events
+        run: node meta/asia.mjs
+        env:
+          BUDGET_MIN: '180'
+      - name: Save them
+        run: |
+          git add meta/asia.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'riftddle-prices'
+            git config user.email 'actions@users.noreply.github.com'
+            git commit -m "Store events: $(date -u +%F)"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 20; done
+          fi

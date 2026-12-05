@@ -47,6 +47,10 @@ jobs:
       - name: Update player history
         continue-on-error: true
         run: node meta/players.mjs
+      # Store events (events.yml reads them daily into meta/asia.json): turn them into site/asia-players.json for Recall. No browser.
+      - name: Write store-event players
+        continue-on-error: true
+        run: node meta/asia.mjs --write-only
       # Writes a News tile for each event in the report, using the card data the Movers step fetched. A problem here keeps the last tiles.
       - name: Update tournament news
         continue-on-error: true
