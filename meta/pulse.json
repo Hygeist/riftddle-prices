@@ -1,0 +1,145 @@
+[
+ {
+  "id": "mexico-city-showdown",
+  "name": "Mexico City Showdown",
+  "country": "Mexico",
+  "date": "2026-12-19",
+  "found": "2026-12-26",
+  "lines": [
+   "Mudkip won with Nasus at 12-1-1, 522 players.",
+   "Top 8: LeBlanc 2, Nasus, Irelia, Kennen, Fiora, Lillia, Rengar.",
+   "Since São Paulo Showdown: new in the top 8 are Nasus, Irelia, LeBlanc, Fiora, Rengar; Diana, Rek'Sai, Mordekaiser, Evelynn, Vex dropped out.",
+   "No deck lists yet."
+  ],
+  "sources": [
+   [
+    "zero.gg",
+    "https://zero.gg/riftbound/events/370850879676792/standings"
+   ]
+  ]
+ },
+ {
+  "id": "sao-paulo-showdown",
+  "name": "São Paulo Showdown",
+  "country": "Brazil",
+  "date": "2026-12-12",
+  "found": "2026-12-26",
+  "lines": [
+   "Romani won with Diana at 13-0-1, 711 players.",
+   "Top 8: Vex 2, Diana, Rek'Sai, Mordekaiser, Evelynn, Kennen, Lillia.",
+   "Since North American Championship: new in the top 8 are Diana, Mordekaiser, Evelynn, Lillia; Sett, Azir, Nasus, Fiora dropped out.",
+   "No deck lists yet."
+  ],
+  "sources": [
+   [
+    "zero.gg",
+    "https://zero.gg/riftbound/events/334317213995842/standings"
+   ]
+  ]
+ },
+ {
+  "id": "north-american-championship",
+  "name": "North American Championship",
+  "country": "United States",
+  "date": "2026-12-11",
+  "found": "2026-12-26",
+  "lines": [
+   "ASC A Turtle won with Kennen at 12-1-2, 405 players.",
+   "Top 8: Kennen 2, Sett, Rek'Sai, Azir, Nasus, Vex, Fiora.",
+   "Since Origin Korea Major: new in the top 8 are Kennen, Sett, Rek'Sai, Azir, Nasus, Vex, Fiora; Annie, Kai'Sa, Master Yi dropped out.",
+   "15 deck lists on the site."
+  ],
+  "sources": [
+   [
+    "zero.gg",
+    "https://zero.gg/riftbound/events/388097701989000/standings"
+   ],
+   [
+    "playriftbound.com",
+    "https://playriftbound.com/en-us/news/announcements/best-ofs-for-the-north-american-championship/"
+   ]
+  ]
+ },
+ {
+  "id": "qingdao-regional-open",
+  "name": "Qingdao Regional Open",
+  "country": "China",
+  "date": "2026-12-05",
+  "found": "2026-12-26",
+  "lines": [
+   "沈阳哇谷.山青知 won with Kennen, 1,240 players.",
+   "The rest of the top 8 isn't in our data.",
+   "No deck lists yet."
+  ],
+  "sources": [
+   [
+    "Riftbound's official China account",
+    "https://www.sina.cn/news/detail/5373249372558715.html"
+   ]
+  ]
+ },
+ {
+  "id": "origin-korea-major",
+  "name": "Origin Korea Major",
+  "country": "South Korea",
+  "date": "2026-12-04",
+  "found": "2026-12-26",
+  "lines": [
+   "노란코코넛 won with Annie at 12-1-1, 537 players.",
+   "Top 8: Kai'Sa 5, Annie 2, Master Yi.",
+   "Since Budapest Showdown: new in the top 8 are Annie; Ornn, Irelia, Lillia, Nasus dropped out.",
+   "No deck lists yet."
+  ],
+  "sources": [
+   [
+    "zero.gg",
+    "https://zero.gg/riftbound/events/329762032383260/standings"
+   ]
+  ]
+ },
+ {
+  "id": "budapest-showdown",
+  "name": "Budapest Showdown",
+  "country": "Hungary",
+  "date": "2026-11-28",
+  "found": "2026-12-26",
+  "lines": [
+   "PoW Kapi won with Ornn at 12-0-2, 551 players.",
+   "Top 8: Irelia 3, Ornn, Master Yi, Lillia, Nasus, Kai'Sa.",
+   "Since Manila Showdown: new in the top 8 are Ornn, Irelia, Master Yi, Lillia, Kai'Sa; Evelynn, Kennen, Riven, Vex, Akali dropped out.",
+   "7 deck lists on the site."
+  ],
+  "sources": [
+   [
+    "zero.gg",
+    "https://zero.gg/riftbound/events/1068442490/standings"
+   ],
+   [
+    "TopDeck.gg",
+    "https://topdeck.gg/event/budapest-showdown-main-event"
+   ]
+  ]
+ },
+ {
+  "id": "manila-showdown",
+  "name": "Manila Showdown",
+  "country": "Philippines",
+  "date": "2026-11-27",
+  "found": "2026-12-26",
+  "lines": [
+   "Andre Ryan See won with Evelynn at 12-1-1, 513 players.",
+   "Top 8: Evelynn 2, Vex 2, Kennen, Riven, Akali, Nasus.",
+   "8 deck lists on the site."
+  ],
+  "sources": [
+   [
+    "zero.gg",
+    "https://zero.gg/riftbound/events/1900432768/standings"
+   ],
+   [
+    "TopDeck.gg",
+    "https://topdeck.gg/event/riftbound-showdown-manila-2026"
+   ]
+  ]
+ }
+]

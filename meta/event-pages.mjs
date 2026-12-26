@@ -4,7 +4,7 @@
 // Big means 500+ players, or a championship or Regional of any size. Side events are left out (Hiro, 2026-12-26).
 // Usage: node meta/event-pages.mjs cards.json
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bare } from './zero.mjs';
@@ -86,3 +86,45 @@ if (!events.length) throw new Error('No events, so the site keeps its own copy')
 const shown = events.slice(0, SHOWN);
 writeFileSync(site('events.json'), JSON.stringify(shown));
 console.log(`Tournament pages: ${shown.map((e) => `${e.name} (${e.rows.filter((r) => r.deck).length} lists)`).join('; ')}.`);
+
+// The pulse: a short note for each big event the first time it shows up, newest first, for scripts and videos to start from.
+// Saved in meta/pulse.json and published as site/whats-new.md. A note is rewritten while its event's results still change.
+const PULSE = resolve(here, 'pulse.json');
+const saved = existsSync(PULSE) ? read(PULSE) : [];
+const ordered = [...events].sort((a, b) => b.date.localeCompare(a.date) || b.players - a.players);
+const countOf = (e) => {
+  const counts = new Map();
+  for (const r of e.rows.filter((x) => x.rank <= 8)) counts.set(r.legend, (counts.get(r.legend) ?? 0) + 1);
+  return counts;
+};
+/** "Nasus 2, Vex": most first. */
+const said = (counts) => [...counts].sort((a, b) => b[1] - a[1]).map(([name, n]) => (n > 1 ? `${name} ${n}` : name)).join(', ');
+/** Only an event whose whole top 8 is known can be compared. */
+const hasTop8 = (e) => e.rows.filter((r) => r.rank <= 8).length >= 8;
+
+function noteOn(e, before) {
+  const won = e.rows[0];
+  const lines = [`${won.player} won with ${won.legend}${won.record ? ` at ${won.record}` : ''}, ${e.players.toLocaleString('en-US')} players.`];
+  if (hasTop8(e)) {
+    lines.push(`Top 8: ${said(countOf(e))}.`);
+    if (before) {
+      const now = countOf(e), then = countOf(before);
+      const fresh = [...now.keys()].filter((l) => !then.has(l)), gone = [...then.keys()].filter((l) => !now.has(l));
+      lines.push(`Since ${before.name}: ${[fresh.length && `new in the top 8 are ${fresh.join(', ')}`, gone.length && `${gone.join(', ')} dropped out`].filter(Boolean).join('; ') || 'the same Legends made the top 8'}.`);
+    }
+  } else lines.push('The rest of the top 8 isn\'t in our data.');
+  const lists = e.rows.filter((r) => r.deck).length;
+  lines.push(lists ? `${lists} deck lists on the site.` : 'No deck lists yet.');
+  return lines;
+}
+
+const today = new Date().toISOString().slice(0, 10);
+const notes = ordered.map((e, i) => ({
+  id: e.id, name: e.name, country: e.country, date: e.date, found: saved.find((n) => n.id === e.id)?.found ?? today,
+  lines: noteOn(e, ordered.slice(i + 1).find(hasTop8)), sources: e.sources,
+}));
+const added = notes.filter((n) => !saved.some((s) => s.id === n.id));
+const all = [...notes, ...saved.filter((s) => !notes.some((n) => n.id === s.id))].sort((a, b) => b.date.localeCompare(a.date));
+writeFileSync(PULSE, `${JSON.stringify(all, null, 1)}\n`);
+writeFileSync(site('whats-new.md'), `# What's new in Riftbound tournaments\nBig events only, newest first. Made by the riftddle-prices job.\n\n${all.map((n) => `## ${n.name}${n.country ? `, ${n.country}` : ''} (${n.date}, added ${n.found})\n${n.lines.map((l) => `- ${l}`).join('\n')}\n- Source: ${n.sources.map(([name, url]) => `[${name}](${url})`).join(', ')}`).join('\n\n')}\n`);
+console.log(added.length ? `New: ${added.map((n) => n.name).join(', ')}.` : 'No new big events.');
