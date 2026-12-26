@@ -1,5 +1,5 @@
 // Tournament deck lists for the site's Decks tab, from TopDeck.gg's API into meta/decks.json. Run by .github/workflows/sync.yml.
-// The rules: current set only, and only since its latest live ban list (meta/sets.json), Constructed events of 200+ players, top 10, each Legend's best list per event, no identical lists.
+// The rules: current set only, and only since its latest live ban list (meta/sets.json), Constructed events of 200+ players, top 10. A second list of a Legend at one event, or an identical list, is marked repeat.
 // It asks once a day. Every other run only republishes the saved file, because sync.mjs rebuilds site/ each time.
 // TopDeck's terms: show a visible credit and link beside the data, and don't sell it. Each list's note and source link carry the credit.
 
@@ -55,20 +55,20 @@ async function fetchDecks(set) {
     const legendName = Object.keys(deck?.Legend ?? {})[0];
     if (!legendName) continue;
     const legendAt = `${e.TID}|${legendName}`;
-    if (legendsAt.has(legendAt)) continue;
-    legendsAt.add(legendAt);
     const print = fingerprint(deck);
-    if (seen.has(print)) continue;
+    // Repeats are kept for the event's own page; the Decks tab leaves them out.
+    const repeat = legendsAt.has(legendAt) || seen.has(print);
+    legendsAt.add(legendAt);
     seen.add(print);
     const champion = legendName.split(',')[0].trim();
     const player = p.name && p.name !== 'Deleted User' ? p.name : 'Anonymous';
     decks.push({
       slug: `td-${slugOf(e.TID)}-${rank}`, name: `${player}'s ${champion}`, tier: 'Tournament', legend: champion, author: player,
       note: `${ordinal(rank)} of ${e.standings.length} at ${e.tournamentName} on ${dayOf(e.startDate)}, going ${p.wins}-${p.losses}-${p.draws}. Via TopDeck.gg.`,
-      source: `https://topdeck.gg/event/${e.TID}`, sourceName: 'TopDeck.gg', list: listOf(deck),
+      source: `https://topdeck.gg/event/${e.TID}`, sourceName: 'TopDeck.gg', list: listOf(deck), country: e.eventData?.country || undefined, repeat: repeat || undefined,
     });
   }
-  console.log(`TopDeck: ${events.length} events (${events.map((e) => e.tournamentName).join('; ')}), ${rows.length} top ${TOP} places, ${decks.length} unique lists.`);
+  console.log(`TopDeck: ${events.length} events (${events.map((e) => e.tournamentName).join('; ')}), ${rows.length} top ${TOP} places, ${decks.filter((d) => !d.repeat).length} unique lists.`);
   return { updated: new Date().toISOString(), set: set.name, from: set.from, decks };
 }
 

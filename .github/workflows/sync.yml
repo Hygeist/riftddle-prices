@@ -69,6 +69,10 @@ jobs:
         run: node meta/decks.mjs
         env:
           TOPDECK_API_KEY: ${{ secrets.TOPDECK_API_KEY }}
+      # Tournament pages, from the report and lists above. The site falls back to its own copy if this is missing.
+      - name: Build the tournament pages
+        continue-on-error: true
+        run: node meta/event-pages.mjs "$RUNNER_TEMP/cards.json"
       # Asks Riot's news page once a day. A problem here keeps the last headlines.
       - name: Update Riot news
         continue-on-error: true
