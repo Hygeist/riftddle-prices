@@ -72,6 +72,9 @@ for (const [source, lists] of groups) {
   }
 }
 
+// China plays on its own platform, so those results are added by hand from the game's official China account.
+events.push(...read(resolve(here, 'event-extra.json')).filter((e) => e.date >= since));
+
 const taken = new Set();
 for (const e of events.sort((a, b) => b.date.localeCompare(a.date) || b.players - a.players)) {
   const slug = slugOf(e.name) || String(e.id);
