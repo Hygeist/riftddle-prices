@@ -3,7 +3,7 @@
 
 export const SITE = 'https://www.zero.gg/riftbound';
 export const AGENT = 'RiftRiddleMeta/1.0 (+https://riftddle.com)';
-export const MIN_PLAYERS = 250;
+export const MIN_PLAYERS = 200;
 /** Limited and team events, and the side events at a Regional Qualifier ("Regional Rebound - RQ Hartford"). */
 export const SIDE_EVENT = /sealed|draft|2v2|\bRQ\b/i;
 
@@ -25,7 +25,7 @@ export function text(record, name) {
 }
 export const bare = (legend) => legend.replace(/ - Starter$/, '');
 
-/** Finished main events of 250+ players on zero.gg's event list, from a date on. `overrides` is a page carrying zero.gg's own side-event marks. */
+/** Finished main events of 200+ players on zero.gg's event list, from a date on. `overrides` is a page carrying zero.gg's own side-event marks. */
 export function eventsIn(list, overrides, from) {
   const side = new Set((overrides.match(/\{_creationTime:[^{}]*kind:"side"[^{}]*\}/g) ?? []).map((r) => count(r, 'uvsEventId')));
   const seen = new Set();

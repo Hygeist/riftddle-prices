@@ -1,6 +1,6 @@
 // Builds the site's Meta report from zero.gg's public pages into meta/report.json. Run by .github/workflows/sync.yml, or by hand with --force.
 // It asks once a week, slowly. Every other run only republishes the saved report, because sync.mjs rebuilds site/ each time.
-// The rules: current set only, main events of 250+ players, month reports add up from the start of the set, and a new set starts from nothing.
+// The rules: current set only, main events of 200+ players, month reports add up from the start of the set, and a new set starts from nothing.
 // zero.gg sends its data inside the page as JavaScript objects, so this looks for the flat records by their first field.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';

@@ -1,4 +1,4 @@
-// Player history: the top 8 of every main event of 250+ players on zero.gg, from every set. Unlike report.json it never starts over.
+// Player history: the top 8 of every main event of 200+ players on zero.gg, from every set. Unlike report.json it never starts over.
 // The first run reads every event once, slowly. After that only events it hasn't seen are read, plus recent ones whose standings may still change.
 // Writes meta/players.json (kept in the repo) and site/players.json for the site's #meta tab. Run by .github/workflows/sync.yml, or by hand.
 // Also writes the top 64 of the same events to meta/finishes.json and site/finishes.json, for Recall's "Top 32 at RQ Vancouver" lines.

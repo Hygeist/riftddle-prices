@@ -1,0 +1,650 @@
+{
+ "event": 388097701989000,
+ "name": "North American Championship",
+ "place": "Las Vegas",
+ "dates": "Dec 11–13, 2026",
+ "start": "2026-12-11",
+ "end": "2026-12-13",
+ "showUntil": "2027-01-28",
+ "field": {
+  "source": "zero.gg",
+  "sourceUrl": "https://zero.gg/riftbound/events/388097701989000/standings",
+  "note": "Legends with 2 or more players.",
+  "legends": [
+   {
+    "champion": "Nasus",
+    "count": 52
+   },
+   {
+    "champion": "Irelia",
+    "count": 39
+   },
+   {
+    "champion": "Vex",
+    "count": 37
+   },
+   {
+    "champion": "Fiora",
+    "count": 36
+   },
+   {
+    "champion": "Lillia",
+    "count": 26
+   },
+   {
+    "champion": "Diana",
+    "count": 23
+   },
+   {
+    "champion": "Kai'Sa",
+    "count": 22
+   },
+   {
+    "champion": "Ornn",
+    "count": 21
+   },
+   {
+    "champion": "Kennen",
+    "count": 18
+   },
+   {
+    "champion": "Master Yi",
+    "count": 16
+   },
+   {
+    "champion": "Sett",
+    "count": 15
+   },
+   {
+    "champion": "Azir",
+    "count": 12
+   },
+   {
+    "champion": "Rek'Sai",
+    "count": 11
+   },
+   {
+    "champion": "Rengar",
+    "count": 9
+   },
+   {
+    "champion": "Riven",
+    "count": 6
+   },
+   {
+    "champion": "Kha'Zix",
+    "count": 5
+   },
+   {
+    "champion": "Draven",
+    "count": 4
+   },
+   {
+    "champion": "Evelynn",
+    "count": 3
+   },
+   {
+    "champion": "LeBlanc",
+    "count": 3
+   },
+   {
+    "champion": "Viktor",
+    "count": 3
+   },
+   {
+    "champion": "Ezreal",
+    "count": 2
+   },
+   {
+    "champion": "Lucian",
+    "count": 2
+   },
+   {
+    "champion": "Pyke",
+    "count": 2
+   },
+   {
+    "champion": "Volibear",
+    "count": 2
+   }
+  ],
+  "total": 373
+ },
+ "picks": [],
+ "day2": {
+  "checked": "2026-12-13T23:48:00Z",
+  "note": "",
+  "top8": [],
+  "legends": [
+   {
+    "champion": "Nasus",
+    "players": 52,
+    "day2": 18,
+    "top58": 10,
+    "top8": 1
+   },
+   {
+    "champion": "Irelia",
+    "players": 39,
+    "day2": 12,
+    "top58": 5,
+    "top8": 0
+   },
+   {
+    "champion": "Vex",
+    "players": 37,
+    "day2": 15,
+    "top58": 9,
+    "top8": 1
+   },
+   {
+    "champion": "Fiora",
+    "players": 36,
+    "day2": 11,
+    "top58": 7,
+    "top8": 1
+   },
+   {
+    "champion": "Lillia",
+    "players": 26,
+    "day2": 3,
+    "top58": 2,
+    "top8": 0
+   },
+   {
+    "champion": "Diana",
+    "players": 23,
+    "day2": 8,
+    "top58": 4,
+    "top8": 0
+   },
+   {
+    "champion": "Kai'Sa",
+    "players": 22,
+    "day2": 6,
+    "top58": 0,
+    "top8": 0
+   },
+   {
+    "champion": "Ornn",
+    "players": 21,
+    "day2": 2,
+    "top58": 1,
+    "top8": 0
+   },
+   {
+    "champion": "Kennen",
+    "players": 18,
+    "day2": 5,
+    "top58": 3,
+    "top8": 2
+   },
+   {
+    "champion": "Master Yi",
+    "players": 16,
+    "day2": 4,
+    "top58": 2,
+    "top8": 0
+   },
+   {
+    "champion": "Sett",
+    "players": 15,
+    "day2": 8,
+    "top58": 5,
+    "top8": 1
+   },
+   {
+    "champion": "Azir",
+    "players": 12,
+    "day2": 5,
+    "top58": 3,
+    "top8": 1
+   },
+   {
+    "champion": "Rek'Sai",
+    "players": 11,
+    "day2": 10,
+    "top58": 5,
+    "top8": 1
+   },
+   {
+    "champion": "Rengar",
+    "players": 9,
+    "day2": 3,
+    "top58": 0,
+    "top8": 0
+   },
+   {
+    "champion": "Riven",
+    "players": 6,
+    "day2": 3,
+    "top58": 1,
+    "top8": 0
+   },
+   {
+    "champion": "Kha'Zix",
+    "players": 5,
+    "day2": 1,
+    "top58": 0,
+    "top8": 0
+   },
+   {
+    "champion": "Draven",
+    "players": 4,
+    "day2": 2,
+    "top58": 1,
+    "top8": 0
+   }
+  ],
+  "legendsNote": "Players from zero.gg, Day 2 from Riot's post. Top 58: the final standings, which set the order for picking a foil-plated Legend."
+ },
+ "final": {
+  "checked": "2026-12-26T03:40:00Z",
+  "note": "Final: A Turtle's Kennen beat Collin K's Sett 2-1.",
+  "listsSource": {
+   "name": "Riot",
+   "url": "https://playriftbound.com/en-us/news/announcements/best-ofs-for-the-north-american-championship/"
+  },
+  "top8": [
+   {
+    "place": 1,
+    "name": "ASC A Turtle",
+    "id": 492741712819315,
+    "champion": "Kennen",
+    "record": "12-1-2",
+    "slug": "vegas-kennen",
+    "story": "Lost one match all weekend and beat Collin K 2-1 in the final.",
+    "tech": [
+     "3 Baron Nashor",
+     "3 The Harrowing",
+     "12 Chaos Rune"
+    ],
+    "list": "Legend:\n1 Kennen, Heart of the Tempest\nChampion:\n1 Kennen, Keeper of Balance\nMainDeck:\n1 Bedeviling Stranger\n3 Carrion Dredger\n3 Tideturner\n3 Traveling Merchant\n3 Hunting Dog\n1 Vex, Apathetic\n3 Illaoi, Prophet of the Great Kraken\n1 Soulgorger\n3 Baron Nashor\n1 Gust\n3 Lightning Rush\n2 Rebuke\n2 Ride the Wind\n2 Switcheroo\n3 Up from the Deep\n3 The Harrowing\n2 Edge of Night\nBattlefields:\n1 Minefield\n1 Ruined Monastery\n1 Zaun Warrens\nRunes:\n12 Chaos Rune\nSideboard:\n1 Ezreal, Prodigy\n1 Kha'Zix, Mutating Horror\n1 Vex, Apathetic\n2 Soulgorger\n1 Gust\n1 Abandon\n3 An Offer You Can't Refuse"
+   },
+   {
+    "place": 2,
+    "name": "100T Collin K",
+    "id": 529685211490738,
+    "champion": "Sett",
+    "record": "11-2-2",
+    "slug": "vegas-sett",
+    "story": "The best of 15 Setts, one game short of the trophy.",
+    "tech": [
+     "3 Fiora, Victorious",
+     "3 Showstopper",
+     "3 Pillaged Armory"
+    ],
+    "list": "Legend:\n1 Sett, The Boss\nChampion:\n1 Sett, Kingpin\nMainDeck:\n3 Irresistible Faefolk\n3 Pit Rookie\n3 Trifarian Captain\n3 First Mate\n2 Kayle, Justified\n1 Kinkou Initiate\n1 Nidalee, Cat Form\n3 Fiora, Victorious\n2 Rengar, Trophy Hunter\n2 Vi, Peacekeeper\n2 Ruin Runner\n3 Punch First\n3 Showstopper\n3 Call to Glory\n2 Rampage\n3 Pillaged Armory\nBattlefields:\n1 Monastery of Hirana\n1 Amateur Recital\n1 Valley of Idols\nRunes:\n6 Body Rune\n6 Order Rune\nSideboard:\n2 Stalwart Goatherd\n1 Vi, Peacekeeper\n1 Mordekaiser, Dominating\n3 Decree of Strength\n2 Repulse\n1 Rampage"
+   },
+   {
+    "place": 3,
+    "name": "DSS Ddragon999",
+    "id": 506441295361330,
+    "champion": "Rek'Sai",
+    "record": "11-3-0",
+    "slug": "vegas-reksai",
+    "story": "The only Rek'Sai in the top 8, from 11 who brought it.",
+    "tech": [
+     "3 Undertitan",
+     "3 Concert Poster",
+     "2 Imperial Decree"
+    ],
+    "list": "Legend:\n1 Rek'Sai, Void Burrower\nChampion:\n1 Rek'Sai, Breacher\nMainDeck:\n3 Carrion Dredger\n3 Inferna\n1 Lingering Animus\n1 Mischievous Marai\n3 Bilgewater Tracker\n1 Faithful Manufactor\n3 Hunting Dog\n3 Noxus Hopeful\n1 Ferrous Forerunner\n3 Undertitan\n1 Blood Rush\n3 Cleave\n3 Cull the Weak\n3 Falling Star\n1 Hidden Blade\n1 Salvage\n2 Imperial Decree\n3 Concert Poster\nBattlefields:\n1 The Candlelit Sanctum\n1 Forbidding Waste\n1 Hunters' Circle\nRunes:\n7 Fury Rune\n5 Order Rune\nSideboard:\n1 Pyke, Dockside Butcher\n2 Ferrous Forerunner\n1 Against the Odds\n2 Salvage\n2 Smite\n1 Imperial Decree\n1 Long Sword"
+   },
+   {
+    "place": 4,
+    "name": "pieisgood15",
+    "id": 444081261202076,
+    "champion": "Azir",
+    "record": "10-2-2",
+    "slug": "vegas-azir",
+    "story": "Only one unit in the main deck besides Azir. The rest is spells and gear.",
+    "tech": [
+     "3 Arise!",
+     "3 Guards!",
+     "3 B.F. Sword"
+    ],
+    "list": "Legend:\n1 Azir, Emperor of the Sands\nChampion:\n1 Azir, Sovereign\nMainDeck:\n1 Vi, Peacekeeper\n3 Defy\n2 Battle Preparations\n2 Deathgrip\n3 Discipline\n3 Hidden Blade\n2 Back Off\n3 Guards!\n3 Arise!\n3 Doran's Shield\n3 Eye of the Herald\n3 Soul Sword\n3 Brutalizer\n2 Hand Hammer\n3 B.F. Sword\nBattlefields:\n1 Hall of Legends\n1 Seat of Power\n1 Trifarian War Camp\nRunes:\n7 Calm Rune\n5 Order Rune\nSideboard:\n1 Ashe, Focused\n1 Vi, Peacekeeper\n1 Charm\n2 Decree of Focus\n1 Hush\n1 Twilight Shroud\n1 Decree of Unity\n2 Salvage"
+   },
+   {
+    "place": 5,
+    "name": "ThunderTrees",
+    "id": 562295041365758,
+    "champion": "Kennen",
+    "record": "10-3-0",
+    "slug": "vegas-kennen-2",
+    "story": "The other Kennen: no Baron, and 3 Order runes for Trifarian Captain.",
+    "tech": [
+     "3 Tornado Warrior",
+     "3 Tail-Cloaked Matriarch",
+     "3 Seal of Discord"
+    ],
+    "list": "Legend:\n1 Kennen, Heart of the Tempest\nChampion:\n1 Kennen, Storm of Shuriken\nMainDeck:\n2 Bedeviling Stranger\n3 Traveling Merchant\n3 Trifarian Captain\n1 Ezreal, Prodigy\n2 Fizz, Trickster\n3 Tornado Warrior\n3 Tail-Cloaked Matriarch\n2 Vex, Apathetic\n1 Kharox\n2 Gust\n3 Lightning Rush\n1 An Offer You Can't Refuse\n1 Flash\n1 Rebuke\n1 Ride the Wind\n1 Switcheroo\n2 Star-Crossed\n3 Seal of Discord\n2 Boots of Swiftness\n2 Edge of Night\nBattlefields:\n1 Trifarian War Camp\n1 Zaun Warrens\n1 Minefield\nRunes:\n9 Chaos Rune\n3 Order Rune\nSideboard:\n1 Vex, Apathetic\n1 Gust\n1 Abandon\n2 An Offer You Can't Refuse\n2 Decree of Unity\n1 Ride the Wind\n1 Switcheroo\n1 Shadows of the Past"
+   },
+   {
+    "place": 6,
+    "name": "ASC weiseguy",
+    "id": 513433108153561,
+    "champion": "Nasus",
+    "record": "10-3-0",
+    "slug": "vegas-nasus",
+    "story": "The only Nasus in the top 8, from the most played Legend of the event.",
+    "tech": [
+     "3 Thousand-Tailed Watcher",
+     "3 Bellows Breath",
+     "3 The Empyrean"
+    ],
+    "list": "Legend:\n1 Nasus, Curator of the Sands\nChampion:\n1 Nasus, Ascended\nMainDeck:\n3 Steel Paws\n3 Lonely Poro\n3 Ravenbloom Student\n1 Tomb-Raider Barbara\n3 Thousand-Tailed Watcher\n3 The Empyrean\n3 Bellows Breath\n1 Charm\n3 Defy\n3 Life from Stone\n3 Stupefy\n3 Discipline\n3 Temporal Breach\n3 Find Your Center\n1 Time Warp\nBattlefields:\n1 Frozen Fortress\n1 Rockfall Path\n1 Sigil of the Storm\nRunes:\n7 Mind Rune\n5 Calm Rune\nSideboard:\n2 Tomb-Raider Barbara\n2 Charm\n1 Crumbling Sands\n1 Decree of Focus\n1 Decree of Insight\n1 Hush\n1 Twilight Shroud\n1 Not So Fast"
+   },
+   {
+    "place": 7,
+    "name": "bsweitz",
+    "id": 520634886506739,
+    "champion": "Vex",
+    "record": "10-3-0",
+    "slug": "vegas-vex",
+    "story": "The best of 37 Vexes.",
+    "tech": [
+     "3 Hunting Blind",
+     "3 Astral Heron",
+     "3 Evelynn, Entrancing"
+    ],
+    "list": "Legend:\n1 Vex, Gloomist\nChampion:\n1 Vex, Apathetic\nMainDeck:\n3 Bedeviling Stranger\n3 Evelynn, Entrancing\n1 Mutated Mouser\n1 Tideturner\n2 Gutter Guardian\n1 Janna, Savior\n1 Pyke, Returned\n2 Reckless Innovator\n2 Vex, Apathetic\n3 Astral Heron\n2 Charm\n2 Defy\n1 En Garde\n1 Gust\n1 An Offer You Can't Refuse\n2 Battle Preparations\n2 Switcheroo\n1 Star-Crossed\n2 Boots of Swiftness\n2 Edge of Night\n2 The Good Stuff\n3 Hunting Blind\nBattlefields:\n1 Fortified Position\n1 Hunters' Circle\n1 Bandle Scouts' Academy\nRunes:\n6 Calm Rune\n6 Chaos Rune\nSideboard:\n3 Sneaky Deckhand\n1 Decree of Focus\n1 Defy\n1 Gust\n1 Hush\n1 An Offer You Can't Refuse\n1 Not So Fast\n1 Star-Crossed",
+    "listNote": "Riot's post lists 41 main deck cards, one over the limit, so one line has an extra copy."
+   },
+   {
+    "place": 8,
+    "name": "asiptofu",
+    "id": 356464662320486,
+    "champion": "Fiora",
+    "record": "9-2-2",
+    "slug": "vegas-fiora",
+    "story": "The best of 36 Fioras.",
+    "tech": [
+     "3 Kayle, Justified",
+     "3 Rift Herald",
+     "2 Elder Dragon"
+    ],
+    "list": "Legend:\n1 Fiora, Grand Duelist\nChampion:\n1 Fiora, Victorious\nMainDeck:\n2 Pit Rookie\n3 Trifarian Captain\n2 First Mate\n3 Kayle, Justified\n1 Akshan, Mischievous\n1 Poppy, Paragon\n3 Rift Herald\n2 Mordekaiser, Dominating\n2 Elder Dragon\n3 Punch First\n1 Repulse\n3 Sacrifice\n2 Riposte\n2 Call to Glory\n1 Rampage\n3 Pillaged Armory\n1 Doran's Blade\n1 Portable Portal\n3 Shepherd's Heirloom\nBattlefields:\n1 Monastery of Hirana\n1 Sunken Temple\n1 Risen Altar\nRunes:\n8 Body Rune\n4 Order Rune\nSideboard:\n2 Stalwart Goatherd\n1 Elder Dragon\n2 Decree of Strength\n1 Repulse\n1 Sabotage\n2 Salvage\n1 Rampage"
+   }
+  ],
+  "nicheTitle": "Best of the rest",
+  "nicheNote": "The highest finish for other Legends that made the top 30.",
+  "niche": [
+   {
+    "place": 9,
+    "name": "lets see lol",
+    "id": 395777183114244,
+    "champion": "Irelia",
+    "record": "9-3-0",
+    "slug": "vegas-irelia",
+    "story": "One place short of the top 8, and the best of 39 Irelias.",
+    "tech": [
+     "3 Defiant Dance",
+     "2 Guardian Angel",
+     "2 Adaptatron (side)"
+    ],
+    "list": "Legend:\n1 Irelia, Blade Dancer\nChampion:\n1 Irelia, Fervent\nMainDeck:\n3 Scuttle Crab\n3 Tideturner\n3 Reckless Innovator\n1 Vex, Apathetic\n1 Charm\n3 Defiant Dance\n3 Defy\n1 En Garde\n1 Gust\n2 Hunker Down\n1 Twilight Shroud\n1 Battle Preparations\n3 Discipline\n1 Meditation\n1 Not So Fast\n1 Rebuke\n1 Ride the Wind\n1 Switcheroo\n2 Find Your Center\n1 Star-Crossed\n2 Guardian Angel\n2 Boots of Swiftness\n1 The Good Stuff\nBattlefields:\n1 Abandoned Hall\n1 Sunken Temple\n1 Targon's Peak\nRunes:\n7 Chaos Rune\n5 Calm Rune\nSideboard:\n1 Pyke, Returned\n2 Adaptatron\n1 Vex, Apathetic\n1 Vex, Cheerless\n1 Crumbling Sands\n1 Abandon\n1 An Offer You Can't Refuse\n1 Star-Crossed\n1 Edge of Night"
+   },
+   {
+    "place": 15,
+    "name": "Aikado",
+    "id": 289612979203055,
+    "champion": "Draven",
+    "record": "9-3-0",
+    "slug": "vegas-draven",
+    "story": "The best of 4 Dravens.",
+    "tech": [
+     "3 Spinning Axe",
+     "3 Kai'Sa, Survivor",
+     "1 Teemo, Scout"
+    ],
+    "list": "Legend:\n1 Draven, Glorious Executioner\nChampion:\n1 Draven, Showboat\nMainDeck:\n3 Bedeviling Stranger\n2 Evelynn, Entrancing\n1 Teemo, Scout\n3 Tideturner\n1 Pyke, Returned\n3 Reckless Innovator\n1 Rek'Sai, Breacher\n3 Kai'Sa, Survivor\n3 Vex, Apathetic\n3 Ferrous Forerunner\n2 Cleave\n2 Gust\n2 Falling Star\n1 Flash\n1 Hard Bargain\n1 Rebuke\n2 Switcheroo\n1 Star-Crossed\n3 Spinning Axe\n1 Edge of Night\nBattlefields:\n1 Zaun Warrens\n1 Amateur Recital\n1 Packed Amphitheater\nRunes:\n7 Chaos Rune\n5 Fury Rune\nSideboard:\n1 Jhin, Murderous Artist\n2 Kha'Zix, Mutating Horror\n1 Beast Below\n1 Abandon\n1 Against the Odds\n1 An Offer You Can't Refuse\n1 Rebuke\n1 Star-Crossed\n1 Thermo Beam"
+   },
+   {
+    "place": 17,
+    "name": "s1m0n",
+    "id": 304269982175196,
+    "champion": "Diana",
+    "record": "8-3-1",
+    "slug": "vegas-diana",
+    "story": "The best of 23 Dianas, with a Baron package of its own.",
+    "tech": [
+     "3 Soulgorger",
+     "2 Baron Nashor",
+     "3 Ride the Wind"
+    ],
+    "list": "Legend:\n1 Diana, Scorn of the Moon\nChampion:\n1 Diana, Lunari\nMainDeck:\n3 Bedeviling Stranger\n3 Tideturner\n2 Traveling Merchant\n1 Fizz, Trickster\n2 Maddened Marauder\n2 Mega-Mech\n3 Soulgorger\n3 The Empyrean\n2 Baron Nashor\n3 Gust\n3 Retreat\n3 Stupefy\n1 Abandon\n3 Ride the Wind\n3 Temporal Breach\n1 Moonfall\n1 Star-Crossed\nBattlefields:\n1 Zaun Warrens\n1 Ripper's Bay\n1 Ruined Monastery\nRunes:\n9 Chaos Rune\n3 Mind Rune\nSideboard:\n1 Traveling Merchant\n1 Vex, Apathetic\n1 Hwei, Brooding Painter\n1 Maddened Marauder\n1 Mega-Mech\n1 Baron Nashor\n1 Abandon\n1 Flash\n1 Moonfall\n1 Star-Crossed"
+   },
+   {
+    "place": 18,
+    "name": "BurningX",
+    "id": 330667868451540,
+    "champion": "Riven",
+    "record": "8-3-1",
+    "slug": "vegas-riven",
+    "story": "The best of only 6 Rivens.",
+    "tech": [
+     "3 Blade of the Exile",
+     "3 Astral Heron",
+     "1 Blitzcrank, Impassive"
+    ],
+    "list": "Legend:\n1 Riven, The Exile\nChampion:\n1 Riven, Deserter\nMainDeck:\n3 Bedeviling Stranger\n2 Scuttle Crab\n2 Tideturner\n3 Traveling Merchant\n1 Pyke, Returned\n3 Reckless Innovator\n2 Vex, Apathetic\n1 Blitzcrank, Impassive\n3 Astral Heron\n1 Baron Nashor\n2 Defy\n3 Life from Stone\n3 Discipline\n2 Meditation\n1 Rebuke\n2 Switcheroo\n1 Star-Crossed\n3 Blade of the Exile\n1 Edge of Night\nBattlefields:\n1 Forge of the Fluft\n1 Bandle Scouts' Academy\n1 Hunters' Circle\nRunes:\n6 Calm Rune\n6 Chaos Rune\nSideboard:\n1 Pyke, Returned\n1 Vex, Apathetic\n1 Decree of Focus\n1 Defy\n1 Gust\n2 Hush\n2 An Offer You Can't Refuse\n1 Star-Crossed"
+   },
+   {
+    "place": 24,
+    "name": "Fatpoe",
+    "id": 552651339724909,
+    "champion": "Lillia",
+    "record": "8-3-1",
+    "slug": "vegas-lillia",
+    "story": "The best of 26 Lillias. Only 3 of them made Day 2.",
+    "tech": [
+     "3 Smoke and Mirrors",
+     "3 Frigid Jewel",
+     "3 Irelia, Fervent"
+    ],
+    "list": "Legend:\n1 Lillia, Bashful Bloom\nChampion:\n1 Lillia, Fae Fawn\nMainDeck:\n3 Ravenbloom Student\n2 Scuttle Crab\n1 Janna, Savior\n3 Irelia, Fervent\n2 Charm\n3 Defy\n3 Hunker Down\n3 Life from Stone\n3 Stupefy\n2 Battle Preparations\n3 Discipline\n3 Smoke and Mirrors\n1 Back Off\n3 Consult the Past\n3 Frigid Jewel\n1 Sprite Fountain\nBattlefields:\n1 Abandoned Hall\n1 Dusk Rose Lab\n1 Seat of Power\nRunes:\n7 Calm Rune\n5 Mind Rune\nSideboard:\n2 Tomb-Raider Barbara\n1 Dr. Mundo, Expert\n1 Decree of Focus\n1 Decree of Insight\n1 Twilight Shroud\n1 Lilting Lullaby\n1 Not So Fast\n1 Unchecked Power\n1 Sprite Fountain"
+   },
+   {
+    "place": 29,
+    "name": "Sand Bird",
+    "id": 454979809693988,
+    "champion": "Master Yi",
+    "record": "8-4-0",
+    "slug": "vegas-master-yi",
+    "story": "The best of 16 Master Yis.",
+    "tech": [
+     "3 Rengar, Trophy Hunter",
+     "3 Lonely Poro",
+     "2 Alpha Strike"
+    ],
+    "list": "Legend:\n1 Master Yi, Wuju Bladesman\nChampion:\n1 Master Yi, Tempered\nMainDeck:\n3 Lonely Poro\n3 Pit Rookie\n3 Scuttle Crab\n2 First Mate\n1 Stalwart Goatherd\n3 Rengar, Trophy Hunter\n3 Elnuk Herd\n2 Ruin Runner\n3 Charm\n3 Defy\n2 En Garde\n3 Punch First\n1 Sabotage\n3 Discipline\n2 Alpha Strike\n1 Back Off\n1 Rampage\nBattlefields:\n1 Grove of the God-Willow\n1 Seat of Power\n1 Zaun Warrens\nRunes:\n7 Body Rune\n5 Calm Rune\nSideboard:\n1 Stalwart Goatherd\n2 Tomb-Raider Barbara\n1 Ruin Runner\n2 Decree of Strength\n1 Hush\n2 Not So Fast\n1 Alpha Strike"
+   },
+   {
+    "place": 30,
+    "name": "JSTR Fase",
+    "id": 511412450582553,
+    "champion": "Ornn",
+    "record": "8-4-0",
+    "slug": "vegas-ornn",
+    "story": "The best of 21 Ornns.",
+    "tech": [
+     "3 Poro Snax",
+     "3 Sterak's Gage",
+     "3 Brutalizer"
+    ],
+    "list": "Legend:\n1 Ornn, Fire Below the Mountain\nChampion:\n1 Ornn, Blacksmith\nMainDeck:\n3 Clockwork Keeper\n3 Patched Porobot\n3 Scuttle Crab\n2 Aspiring Engineer\n3 Pit Crew\n3 Charm\n3 Defy\n3 Seal of Focus\n1 Cloth Armor\n3 Poro Snax\n3 Brutalizer\n2 Guardian Angel\n1 Mask of Foresight\n3 Sprite Fountain\n3 Sterak's Gage\nBattlefields:\n1 Ornn's Forge\n1 Seat of Power\n1 Veiled Temple\nRunes:\n9 Calm Rune\n3 Mind Rune\nSideboard:\n3 Disarming Rake\n1 Pickpocket\n2 Decree of Focus\n2 Decree of Insight\n1 Twilight Shroud\n1 Unchecked Power"
+   }
+  ],
+  "winrates": [
+   {
+    "legend": "Void Burrower",
+    "players": 11,
+    "w": 73,
+    "l": 42,
+    "d": 4
+   },
+   {
+    "legend": "Emperor of the Sands",
+    "players": 12,
+    "w": 56,
+    "l": 38,
+    "d": 6
+   },
+   {
+    "legend": "The Boss",
+    "players": 15,
+    "w": 73,
+    "l": 55,
+    "d": 6
+   },
+   {
+    "legend": "Glorious Executioner",
+    "players": 4,
+    "w": 19,
+    "l": 15,
+    "d": 1
+   },
+   {
+    "legend": "The Exile",
+    "players": 6,
+    "w": 25,
+    "l": 21,
+    "d": 2
+   },
+   {
+    "legend": "Gloomist",
+    "players": 37,
+    "w": 153,
+    "l": 132,
+    "d": 6
+   },
+   {
+    "legend": "Curator of the Sands",
+    "players": 52,
+    "w": 194,
+    "l": 185,
+    "d": 12
+   },
+   {
+    "legend": "Grand Duelist",
+    "players": 36,
+    "w": 128,
+    "l": 122,
+    "d": 14
+   },
+   {
+    "legend": "Scorn of the Moon",
+    "players": 23,
+    "w": 83,
+    "l": 80,
+    "d": 9
+   },
+   {
+    "legend": "Blade Dancer",
+    "players": 39,
+    "w": 137,
+    "l": 133,
+    "d": 12
+   },
+   {
+    "legend": "Wuju Bladesman",
+    "players": 16,
+    "w": 52,
+    "l": 52,
+    "d": 6
+   },
+   {
+    "legend": "Heart of the Tempest",
+    "players": 18,
+    "w": 59,
+    "l": 61,
+    "d": 7
+   },
+   {
+    "legend": "Voidreaver",
+    "players": 5,
+    "w": 14,
+    "l": 15,
+    "d": 4
+   },
+   {
+    "legend": "Pridestalker",
+    "players": 9,
+    "w": 29,
+    "l": 36,
+    "d": 2
+   },
+   {
+    "legend": "Daughter of the Void",
+    "players": 22,
+    "w": 68,
+    "l": 86,
+    "d": 2
+   },
+   {
+    "legend": "Fire Below the Mountain",
+    "players": 21,
+    "w": 47,
+    "l": 66,
+    "d": 3
+   },
+   {
+    "legend": "Deceiver",
+    "players": 3,
+    "w": 6,
+    "l": 10,
+    "d": 0
+   },
+   {
+    "legend": "Agony's Embrace",
+    "players": 3,
+    "w": 6,
+    "l": 10,
+    "d": 0
+   },
+   {
+    "legend": "Bashful Bloom",
+    "players": 26,
+    "w": 47,
+    "l": 83,
+    "d": 6
+   },
+   {
+    "legend": "Herald of the Arcane",
+    "players": 3,
+    "w": 5,
+    "l": 9,
+    "d": 0
+   }
+  ],
+  "facts": [
+   {
+    "head": "Ten of 11 Rek'Sais made Day 2",
+    "text": "No Legend converted better. Rek'Sai also had the best win rate of any Legend with 5 or more players: 73-42-4, or 63%. Only one reached the top 8, and Ddragon999 took it to 3rd."
+   },
+   {
+    "head": "Kennen won it with a losing record overall",
+    "text": "All the Kennens together went 59-61-7. A Turtle and ThunderTrees both made the top 8 anyway, and Kennen was the only Legend with two."
+   },
+   {
+    "head": "Two Kennens, two different decks",
+    "text": "A Turtle ran 12 Chaos runes and brought Baron Nashor back with The Harrowing. ThunderTrees ran 3 Order runes and no Baron at all. Their main decks share only 14 of 39 cards."
+   },
+   {
+    "head": "Lillia was the flop",
+    "text": "26 players brought Lillia and 3 made Day 2. Together they went 47-83-6, or 37%."
+   },
+   {
+    "head": "Seven Legends in the top 8",
+    "text": "In Stuttgart in November, before the bans, four of the top 8 were Riven. In Vegas only 6 players brought her."
+   },
+   {
+    "head": "Eight more for the World Showcase",
+    "text": "The top 8 joined the eight from Stuttgart. The last eight places are decided in Shanghai in early January."
+   }
+  ],
+  "posts": []
+ }
+}

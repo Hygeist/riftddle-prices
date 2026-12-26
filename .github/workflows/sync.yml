@@ -39,6 +39,14 @@ jobs:
           node movers/snapshot.mjs
           curl -fsS -A 'RiftRiddlePriceCheck/1.0 (+https://riftddle.com)' -o "$RUNNER_TEMP/cards.json" https://riftddle.1cshen.workers.dev/data/cards.json
           node movers/movers.mjs movers/price-history.jsonl "$RUNNER_TEMP/cards.json" site/movers.json
+      # Today's TCGplayer prices for the whole site, so decks and cards stay current without a site deploy. Uses the last saved day if today's read failed.
+      - name: Publish the day's prices
+        continue-on-error: true
+        run: node movers/prices.mjs
+      # The big event at the top of the Meta page. The site falls back to its own copy if this is missing.
+      - name: Publish the featured event
+        continue-on-error: true
+        run: cp meta/featured-event.json site/featured-event.json
       # Asks zero.gg once a week. A problem here keeps the last report and must not stop the rest publishing.
       - name: Update the Meta report
         continue-on-error: true

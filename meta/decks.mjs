@@ -1,5 +1,5 @@
 // Tournament deck lists for the site's Decks tab, from TopDeck.gg's API into meta/decks.json. Run by .github/workflows/sync.yml.
-// The rules: current set only, and only since its latest live ban list (meta/sets.json), Constructed events of 250+ players, top 10, each Legend's best list per event, no identical lists.
+// The rules: current set only, and only since its latest live ban list (meta/sets.json), Constructed events of 200+ players, top 10, each Legend's best list per event, no identical lists.
 // It asks once a day. Every other run only republishes the saved file, because sync.mjs rebuilds site/ each time.
 // TopDeck's terms: show a visible credit and link beside the data, and don't sell it. Each list's note and source link carry the credit.
 
@@ -9,10 +9,11 @@ import { fileURLToPath } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const SAVED = resolve(here, 'decks.json');
+const EVENT_LISTS = resolve(here, 'event-decks.json');
 const OUT = process.argv.find((a) => a.endsWith('.json')) ?? resolve(here, '../site/tournament-decks.json');
 const KEY = process.env.TOPDECK_API_KEY;
 
-const MIN_PLAYERS = 250;
+const MIN_PLAYERS = 200;
 const TOP = 10;
 const CHECK_EVERY = 20 * 3_600_000;
 const ZONES = [['Legend', 'Legend'], ['Champion', 'Champion'], ['Mainboard', 'MainDeck'], ['Battlefields', 'Battlefields'], ['Runes', 'Runes'], ['Sideboard', 'Sideboard']];
@@ -88,5 +89,7 @@ if (KEY && (!saved || saved.from !== set.from || Date.now() - Date.parse(saved.u
 }
 if (current) {
   mkdirSync(dirname(OUT), { recursive: true });
-  writeFileSync(OUT, JSON.stringify(current));
+  // Lists from Riot's own posts for events TopDeck.gg doesn't run, added by hand. They retire with the set or ban list they were played under.
+  const extra = existsSync(EVENT_LISTS) ? JSON.parse(readFileSync(EVENT_LISTS, 'utf8')).filter((d) => d.date >= set.from) : [];
+  writeFileSync(OUT, JSON.stringify({ ...current, decks: [...extra.map(({ date, ...d }) => d), ...current.decks] }));
 }
